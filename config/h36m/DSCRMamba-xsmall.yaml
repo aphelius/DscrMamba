@@ -7,7 +7,7 @@ epochs: 70
 
 # Model
 model_name: DSCRMamba
-n_layers: 26
+n_layers: 12
 dim_in: 3 
 dim_feat: 64
 dim_rep: 512
